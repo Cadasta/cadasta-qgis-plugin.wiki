@@ -1,8 +1,11 @@
+.. |project_name| replace:: Cadasta-qgis-plugin
+
+.. _development_under_linux:
+
 Development under Gnu/Linux
 ===========================
 
-Cadasta QGIS Plugin is written in python and runs as a plugin in
-QGIS.
+|project_name| is written in python and runs as a plugin in.
 
 
 Quick Installation Guide - Linux (Debian based)
@@ -13,11 +16,11 @@ Debian based linux system such as Ubuntu or Mint.
 
 To develop on the plugin, you first need to copy it to your local system. If
 you are a developer, the simplest way to do that is go to
-:file:`~/.qgis2/python/plugins` and clone Cadasta QGIS Plugin from our GitHub
+:file:`~/.qgis2/python/plugins` and clone |project_name| from our GitHub
 repository page like this::
 
-   git clone git://github.com/kartoza/cadasta-qgis-plugin.git develop        (for read only)
-   git clone git@github.com:kartoza/cadasta-qgis-plugin.git develop   (to commit changes)
+    git clone git://github.com/kartoza/cadasta-qgis-plugin.git develop        (for read only)
+    git clone git@github.com:kartoza/cadasta-qgis-plugin.git develop   (to commit changes)
 
 QGIS installed in a non-standard location
 .........................................
@@ -38,7 +41,7 @@ option disabled), you could run these commands (or add them to your ~/
     use it do ``source run-env-linux.sh`` after which make targets etc. should
     work.
 
-Adding Cadasta QGIS Plugin to your python path:
+Adding |project_name| to your python path:
 ..........................................
 
 Lastly, you should add the |project_name| plugin folder to your PYTHONPATH so
@@ -61,10 +64,9 @@ diagnostics) by doing this within the |project_name| plugin folder::
    make test
 
 You can also run individual tests using nose. For example to run the
-api tests you would do::
+safe_qgis tools tests you would do::
 
-   nosetests -v cadasta.api.test
-
+    nosetests -v cadasta.api.test
 
 If you wish to run tests under xvfb (a virtual framebuffer), you can do::
 
@@ -101,7 +103,7 @@ In the resulting project dialog, set the following details:
 * :guilabel:`(linux) Directory` :
   :kbd:`/home/<your user name>/.qgis2/python/plugins/cadasta-qgis-plugin/`
 * :guilabel:`(windows) Directory` :
-  :kbd:`/home/<your user name>/.qgis2/python/plugins/inasafe/`
+  :kbd:`/home/<your user name>/.qgis2/python/plugins/cadasta-qgis-plugin/`
 * :guilabel:`Choose project type` : :kbd:`Python`
 * :guilabel:`Grammar Version` : :kbd:`2.7`
 * :guilabel:`Add project directory to PYTHONPATH?` : :kbd:`check`
