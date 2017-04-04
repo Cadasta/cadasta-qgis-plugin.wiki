@@ -8,26 +8,34 @@
 4. Await for "Success".  And then click "Save" (Ignore Auth token is empty)
 
 ## Pull in a Project 
+
+
+## Create a Project
 1. Unless you are willing to create a project with only the default fields (Party Name, Party Type, Location Type, Tenure Type), it is recommended that you set up a project on the Cadasta platform. Upload a custom questionaire.
-2. Upload a layer that has an attribute table that  ##### THIS IS A PROBLEM AS  ####### 
+---> Not sure what to recommend here <---
+2. Upload a layer that has attributes that match all of the required fields.  (May be best to prep in excel and join with the Properties Join option.
 
 
 
-## Great for...
+## Selling Points
 - [ ] Creating a new project and uploading existing shapefiles (files must be merged together and have all of the required field values in the attribute table)
   (We should figure out tools/workflows that are good for adding in the custom fields that Cadasta requires-- as I am sure most partners will not have those already loaded up in their attribute tables)
 - [ ] Downloading existing MultiPolygon projects-- great support for large and complicated polygons 👍 
 
 
+Little Details We Should Mention in the Docs:
+- Project List includes Archived Projects.  This is useful because if you are collecting parcel information every year, you can begin to compare year after year or be able to analyze different qualities of a parcel. 
 
-## POSSIBLE ISSUES
+# TO DOs
+
+### POSSIBLE ISSUES
 - [ ] Project List :: alphabetizes by capital and then by lower case
   ==> Cadasta Bug: I think this is done on the API side; we may want to adjust that so that it is cap insensitive
 - [ ] Error Messaging :: should have better error handling 
   ===> projects with no description or no records?
 - [ ] Required Fields on Project Creation/Update :: project URL is required??
 
-## NICE TO HAVES
+### NICE TO HAVES
 - **Cleaner User Interface**
   - [ ] window sizing: takes over whole height of screen
   - [ ] Grid View: would prefer steps to be top-down rather than right-left. For example, when you pull down the project list, you must click on the "Get Available Projects" on the right and then choose a project on the left. Not intuitive for countries that have left-right languages.
@@ -40,6 +48,3 @@
 - Styling Packages
   - [ ] Can we 
   - [ ] Cadasta TO DO: Create rule-based styling... list of points... list of polygon categories
-
-Little Details We Should Mention in the Docs:
-- Project List includes Archived Projects.  This is useful because if you are collecting parcel information every year, you can begin to compare year after year or be able to analyze different qualities of a parcel. 
