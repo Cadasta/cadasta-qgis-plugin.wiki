@@ -12,8 +12,8 @@
 
 ## Create a Project
 1. Unless you are willing to create a project with only the default fields (Party Name, Party Type, Location Type, Tenure Type), it is recommended that you set up a project on the Cadasta platform. Upload a custom questionaire.
----> Not sure what to recommend here <---
 2. Upload a layer that has attributes that match all of the required fields.  (May be best to prep in excel and join with the Properties Join option.
+---> Not sure what to recommend here <---
 
 
 
@@ -23,8 +23,17 @@
 - [ ] Downloading existing MultiPolygon projects-- great support for large and complicated polygons 👍 
 
 
-Little Details We Should Mention in the Docs:
+## Little Details We Should Mention in the Docs:
 - Project List includes Archived Projects.  This is useful because if you are collecting parcel information every year, you can begin to compare year after year or be able to analyze different qualities of a parcel. 
+
+
+## Recommended Plugins to Work With
+1. GPS Tools
+2. OpenLayers Plugin: for basemaps (OSM and Google Maps)
+3. 
+
+(https://plugins.qgis.org/plugins/most_downloaded/)[Most downloaded plugins]
+
 
 # TO DOs
 
