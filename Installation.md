@@ -7,8 +7,11 @@
 3. Choose "Manage and install Plugins..."
 4. In the window that opens up, go to "Settings". Click "Add" on the bottom right. 
 5. Fill in...
-   Name: Cadasta Plugin
-   URL: http://plugins.kartoza.com/plugin
+
+   *Name*: Cadasta Plugin
+
+   *URL*: http://plugins.kartoza.com/plugin
+
    (the rest can be left to the default)
 6. Click "Ok". 
 7. Click "Close". 
