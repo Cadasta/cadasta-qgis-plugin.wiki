@@ -1,14 +1,24 @@
 ## Setting up your Cadasta Account in QGIS:
 1. Click "Options"
 2. Fill out the form...
-   **Cadasta Instance URL**: https://demo.cadasta.org/ (OR https://platform.cadasta.org/)
-   **Cadasta Username**: {Cadasta username}
-   **Cadasta Password**: {Cadasta password}
+**Cadasta Instance URL**: https://demo.cadasta.org/ (OR https://platform.cadasta.org/)
+
+**Cadasta Username**: {Cadasta username}
+
+**Cadasta Password**: {Cadasta password}
+
 3. Click "Test Connection"
+
 4. Await for "Success".  And then click "Save" (Ignore Auth token is empty)
 
-## Pull in a Project 
-
+## Pull in a Project
+Note: This is for pulling in existing projects that you have already collected data for.
+1. Choose the "Download Project" option.
+2. Click "Get Available Projects...".
+3. Wait for the projects to get pulled down and then choose the project you want to analyze.
+4. Once selected, click "Next" and wait for the data to download (you can tell because the loading bar reaches 100%)
+5. Close out.
+6. You will now see files added to your QGIS dashboard. Depending on what was collected in your project, you should see three files: (1) a polygon, polyline or point file that has all of the location attributes, (2) party csv file, and (3) relationship csv file.
 
 ## Create a Project
 1. Unless you are willing to create a project with only the default fields (Party Name, Party Type, Location Type, Tenure Type), it is recommended that you set up a project on the Cadasta platform. Upload a custom questionaire.
