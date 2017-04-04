@@ -40,9 +40,12 @@ Note: This is for pulling in existing projects that you have already collected d
 ## Recommended Plugins to Work With
 1. GPS Tools
 2. OpenLayers Plugin: for basemaps (OSM and Google Maps)
-3. 
 
 (https://plugins.qgis.org/plugins/most_downloaded/)[Most downloaded plugins]
+
+Command line tools: ogr2ogr ==> bulk merging 
+
+
 
 
 # TO DOs
