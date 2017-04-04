@@ -68,5 +68,5 @@ Command line tools: ogr2ogr ==> bulk merging
   - [ ] Would be nice to upload multiple layers...like gpx traces... but there is a workaround, which is to merge files and convert to shapefiles... 
 
 - Styling Packages
-  - [ ] Can we 
+  - [ ] Can we package styling rules for partners? Based on symbology column?  That may be an issue... 
   - [ ] Cadasta TO DO: Create rule-based styling... list of points... list of polygon categories
