@@ -50,6 +50,8 @@ Command line tools: ogr2ogr ==> bulk merging
 
 # TO DOs
 
+--> Resources with QGIS???
+
 ### POSSIBLE ISSUES
 - [ ] Project List :: alphabetizes by capital and then by lower case
   ==> Cadasta Bug: I think this is done on the API side; we may want to adjust that so that it is cap insensitive
