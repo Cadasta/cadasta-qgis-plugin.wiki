@@ -25,8 +25,6 @@ Note: This is for pulling in existing projects that you have already collected d
 2. Upload a layer that has attributes that match all of the required fields.  (May be best to prep in excel and join with the Properties Join option.
 ---> Not sure what to recommend here <---
 
-
-
 ## Selling Points
 - [ ] Creating a new project and uploading existing shapefiles (files must be merged together and have all of the required field values in the attribute table)
   (We should figure out tools/workflows that are good for adding in the custom fields that Cadasta requires-- as I am sure most partners will not have those already loaded up in their attribute tables)
