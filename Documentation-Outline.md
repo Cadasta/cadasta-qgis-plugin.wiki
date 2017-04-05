@@ -60,6 +60,7 @@ Command line tools: ogr2ogr ==> bulk merging
 - [ ] Error Messaging :: should have better error handling 
   ===> projects with no description or no records?
 - [ ] Required Fields on Project Creation/Update :: project URL is required??
+- [ ] Project Names should have org name as well-- for Namati partners and us
 
 ### NICE TO HAVES
 - **Cleaner User Interface**
