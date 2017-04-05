@@ -53,6 +53,8 @@ Command line tools: ogr2ogr ==> bulk merging
 --> Resources with QGIS???
 
 ### POSSIBLE ISSUES
+- [ ] Merge conflict, version control. ISSUES :: Pulls down fresh layer 
+- Layer names are the URLs... super confusing
 - [ ] Project List :: alphabetizes by capital and then by lower case
   ==> Cadasta Bug: I think this is done on the API side; we may want to adjust that so that it is cap insensitive
 - [ ] Error Messaging :: should have better error handling 
