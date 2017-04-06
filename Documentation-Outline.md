@@ -11,6 +11,8 @@
 
 4. Await for "Success".  And then click "Save" (Ignore Auth token is empty)
 
+Note: If you want to switch databases, you have to hit "clear".
+
 ## Pull in a Project
 Note: This is for pulling in existing projects that you have already collected data for.
 1. Choose the "Download Project" option.
