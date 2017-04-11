@@ -2,7 +2,7 @@
 
 ### I. [Installation Guide](./Installation)
 
-### II. [Getting Started](./Documentation-Outline)
+### II. [Getting Started](./Instructions)
 
 ### II. Dev Installation Guides
   1. [Coding Standards](./Coding-Standard)
