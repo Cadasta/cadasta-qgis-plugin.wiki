@@ -45,33 +45,3 @@ Note: This is for pulling in existing projects that you have already collected d
 
 Command line tools: ogr2ogr ==> bulk merging 
 
-
-
-
-# TO DOs
-
---> Resources with QGIS???
-
-### POSSIBLE ISSUES
-- [ ] Merge conflict, version control. ISSUES :: Pulls down fresh layer 
-- Layer names are the URLs... super confusing
-- [ ] Project List :: alphabetizes by capital and then by lower case
-  ==> Cadasta Bug: I think this is done on the API side; we may want to adjust that so that it is cap insensitive
-- [ ] Error Messaging :: should have better error handling 
-  ===> projects with no description or no records?
-- [ ] Required Fields on Project Creation/Update :: project URL is required??
-- [ ] Project Names should have org name as well-- for Namati partners and us
-
-### NICE TO HAVES
-- **Cleaner User Interface**
-  - [ ] window sizing: takes over whole height of screen
-  - [ ] Grid View: would prefer steps to be top-down rather than right-left. For example, when you pull down the project list, you must click on the "Get Available Projects" on the right and then choose a project on the left. Not intuitive for countries that have left-right languages.
-  - [ ] Change the sizing of some of the text boxes-- some are massive. 
-  - [ ] Add padding to the buttons
-  
-- Layer Support
-  - [ ] Would be nice to upload multiple layers...like gpx traces... but there is a workaround, which is to merge files and convert to shapefiles... 
-
-- Styling Packages
-  - [ ] Can we package styling rules for partners? Based on symbology column?  That may be an issue... 
-  - [ ] Cadasta TO DO: Create rule-based styling... list of points... list of polygon categories
