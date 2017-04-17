@@ -32,3 +32,4 @@
 - Styling Packages
   - [ ] Can we package styling rules for partners? Based on symbology column?  That may be an issue... 
   - [ ] Cadasta TO DO: Create rule-based styling... list of points... list of polygon categories
+  - [ ] Grey out the text box that lists logs after the Submit button
