@@ -7,7 +7,8 @@
 - [ ] Is it possible to automate the JOIN with the relationships and party csv files?  
 - [ ] Merge conflicts/version control? When you pull down a project and then pull it down again, the plugin pulls down a fresh project.  Is there any way for it to see that the project has already been pulled down? 
   * This is a fix we likely need on the Cadasta side
-- [ ] What QGIS version is supported.
+- [ ] What QGIS version is supported?
+- [ ] What does user permissions look like? 
 
 ### ISSUES
 - [ ] BIG: Create Project -- running into issues with uploading custom fields. Are text fields the default option?  Any way to add integers and select choices to the field types?  
